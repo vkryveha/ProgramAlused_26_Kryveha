@@ -50,6 +50,9 @@
     <Compile Include="too_3_1.py">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="Too_3_3.py">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="Ülesanne  2_1.py">
       <SubType>Code</SubType>
     </Compile>
