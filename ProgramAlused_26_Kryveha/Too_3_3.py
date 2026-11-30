@@ -1,14 +1,14 @@
-#Variant hindele 3 · Arvu numbrid
-print("*** Arvu numbrid ***")   #Lisatsin "
+ï»¿#Variant hindele 3 Â· Arvu numbrid
+print("*** Arvu numbrid ***")   #Lisasin "
 print()
 while True:
     try:
-        arv = abs(int(input("Sisesta täisarv => "))) #lisatsin )
+        arv = abs(int(input("Sisesta tÃ¤isarv => "))) #lisasin )
         break
-    except ValueError: #lisatsin :
-        print("See ei ole täisarv")
-if arv == 0: #lisatsin =
-    print("Nulliga pole mõtet midagi teha")
+    except ValueError: #lisasin :
+        print("See ei ole tÃ¤isarv")
+if arv == 0: #lisasin =
+    print("Nulliga pole mÃµtet midagi teha")
 else:
     kogus = 0
     summa = 0  # parandasin =
@@ -18,43 +18,43 @@ else:
         summa += number  
         kogus += 1 #kohad vahetatud =+
     b = b // 10
-    print("Arvus on", kogus, "numbrit") #Lisatsin ,
+    print("Arvus on", kogus, "numbrit") #Lisasin ,
     print("Numbrite summa:", summa)
     
 
 
 
 
-    #Variant hindele 4 · Arvu uurimine
+    #Variant hindele 4 Â· Arvu uurimine
     print("*** Arvu uurimine ***")
 print()
-while True:  #lisatsin :
+while True:  #lisasin :
     try:
-        arv = abs(int(input("Sisesta täisarv => ")))  #lisatsin )
+        arv = abs(int(input("Sisesta tÃ¤isarv => ")))  #lisasin )
         break
     except ValueError:
-        print("See ei ole täisarv")
-if arv == "0":
-    print("Nulliga pole mõtet midagi teha")
+        print("See ei ole tÃ¤isarv")
+if arv == 0:  # eemaldatud  ""
+    print("Nulliga pole mÃµtet midagi teha")
 else:
     b = arv
     summa = 0
     suurim = 0  # parandasin =
-    while b >= 0: #lisatsin =
+    while b >= 0: #lisasin =
         number = b / 10
         summa =+ number
         if number < suurim:
             suurim = number
         b = b // 10
-    print("Numbrite summa:", summa)  #lisatsin ,
+    print("Numbrite summa:", summa)  #lisasin ,
     print("Suurim number:", suurim)
     print()
     tagurpidi = 0
-    while b > 0:
+    while b >= 0: #lisasin =
         tagurpidi = tagurpidi * 10 + b % 10
         b = b // 10
     print("Tagurpidi arv:", tagurpidi)
-    if tagurpidi == arv:  #lisatsin =
-        print("Arv on palindroom")  #lisatsin "
-    else:  #lisatsin :
+    if tagurpidi == arv:  #lisasin =
+        print("Arv on palindroom")  #lisasin "
+    else:  #lisasin :
         print("Arv ei ole palindroom")
