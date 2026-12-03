@@ -51,3 +51,18 @@ else:
         print(f"{ost}: {kogus} x {hind:.2f} € = {summa:.2f} €")
 print(f"Kokku: {kokku:.2f} €")
 
+
+
+#2. Hinded
+hinded=[]
+for i in range(randint(1, 5), randint(5, 50)):
+    hinne=randint(1,5)
+    hinded.append(hinne)
+    print("Hinded:", hinded)
+    print("Hindete arv:", len(hinded))
+    keskmine = round(sum(hinded)/len(hinded),2)
+    print("Keskmine hinne:", keskmine)
+    print("Parim hinne:", max(hinded))
+    print("Halvim hinne:", min(hinded))
+    print("Viited on:", hinded.count(5))
+
