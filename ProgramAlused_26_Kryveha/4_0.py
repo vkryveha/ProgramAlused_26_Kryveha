@@ -1,0 +1,53 @@
+#1. Ostunimekiri
+tooted.append('juust')
+print("Tooted pärast juustu lisamist:", tooted)
+tooted.insert(0, 'munad')
+tooted = ['piim', 'leib', 'või']
+print("Tooted enne miitmist:", tooted)
+print("Tooted pärast munade lisamist:", tooted)
+tooted.remove('või')
+print("Tooted pärast või eemaldamist:", tooted)
+tooted.sort()
+for i, toode in enumerate(tooted, 1):
+    print(f"{i}. {toode}")
+print("Tooted kokku:", len(tooted))
+
+
+
+from random import *
+hinnad=[]
+for toode in tooted:
+    hind=round(uniform (0.5,3), 2)
+    hinnad.append(hind)
+print("Tooted ja hinnad:")
+for i in range(len(tooted)):
+    print(f"{tooted[i]}: {hinnad[i]} €")
+arve=[]
+kokku=0
+for ost in tooted:
+    while True:
+        vastus = input(f"Kas soovid osta {ost}? (jah/ei): ").strip().lower()
+        if vastus in ['jah', 'ei']:
+            break
+        else:
+            print("Palun sisesta ['jah' või 'ei'.")
+    if vastus == 'jah':
+        while True:
+            kogus = input(f"Kui palju {ost} soovid osta? ")
+            if kogus.isdigit() and int(kogus) > 0:
+                kogus = int(kogus)
+                break
+            else:
+                print("Palun sisesta positiivne täisarv.")
+        summa = kogus * hinnad[tooted.index(ost)]
+        kokku += summa
+        print(f"Ostetud: {kogus} x {ost} = {summa:.2f} €")
+        arve.append((ost, kogus, hinnad[tooted.index(ost)], summa))
+if kokku==0:
+    print("Sa ei ostnud midagi.")
+else:
+    print(f"\nArve nr {randint(100, 9999)}:")
+    for ost, kogus, hind, summa in arve:
+        print(f"{ost}: {kogus} x {hind:.2f} € = {summa:.2f} €")
+print(f"Kokku: {kokku:.2f} €")
+
