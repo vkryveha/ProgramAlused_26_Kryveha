@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>db5558f0-41ec-40c1-986f-b28d735915ca</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Too_3_3.py</StartupFile>
+    <StartupFile>Too_4_1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -54,6 +54,9 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Too_3_3.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Too_4_1.py">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Ülesanne  2_1.py">
