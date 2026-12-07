@@ -1,37 +1,47 @@
-# #ülesanne 2.2. Kordustega nimed 
-# nimed = ["Mari", "Anna", "Mari", "Jaan", "Anna"]
-# # Ülesanne 2.3. Vanused
+#ülesanne 2.2. Kordustega nimed 
+nimed = ["Mari", "Anna", "Mari", "Jaan", "Anna"]
+uued = []
+for nimi in nimed:
+    if nimi not in uued:
+        uued.append(nimi)
+print(uued)
 
-# vanused = [16, 18, 20, 25, 30]
+# Ülesanne 2.3. Vanused
 
-# print("Suurim vanus:", max(vanused))
-# print("Väikseim vanus:", min(vanused))
-# print("Vanuste summa:", sum(vanused))
+vanused = [16, 18, 20, 25, 30]
 
-# keskmine = sum(vanused) / len(vanused)
-# print("Keskmine vanus:", round(keskmine, 2))
+print("Suurim vanus:", max(vanused))
+print("Väikseim vanus:", min(vanused))
+print("Vanuste summa:", sum(vanused))
 
-# # Ülesanne 8. Võrdse pikkusega sõned
-# sõnad = ["tamm", "taevas", "elevant"]
-# pikkus = 0
-# for sõna in sõnad:
-#     if len(sõna) > pikkus:
-#         pikkus = len(sõna)
-# uued_sõnad = []
-# for sona in sõnad:
-#     vahe = pikkus - len(sõna)
-#     uus = sõna + "_" * vahe
-#     uued_sõnad.append(uus)
-# print("Uued sõnad:", uued_sõnad)
-# # Ülesanne 15. Lihtne sõnaraamat
+keskmine = sum(vanused) / len(vanused)
+print("Keskmine vanus:", round(keskmine, 2))
 
-# arv = [1, 2, 3, 4]
-# eesti = ["üks", "kaks", "kolm", "neli"]
-# inglise = ["one", "two", "three", "four"]
-# itaalia = ["uno", "due", "tre", "quattro"]
+# Ülesanne 8. Võrdse pikkusega sõned
+list1=['tamm', 'taevas', 'elevant']
+list2['a', 'aa', 'aaa', 'aaaa', 'aaaaa']
+list3['qweasdqweas', 'q', 'rteww', 'ewqqqq']
+max_pikkus = max (len(s) for s in list1)
+for i in range(len(list1)):
+    list[i]= list[i].ljust(max_pikkus1, '_')
+print("list1:", list1)
+unikaalsed=[]
+for s in list2:
+    if s not in unikaalsed:
+        unikaalsed.append(s)
 
-# for i in range(len(arv)):
-#    print(arv[i], "-", eesti[i], "-", inglise[i], "-", itaalia[i])
+print("list2:", dublikaadid)
+
+
+# Ülesanne 15. Lihtne sõnaraamat
+
+arv = [1, 2, 3, 4]
+eesti = ["üks", "kaks", "kolm", "neli"]
+inglise = ["one", "two", "three", "four"]
+itaalia = ["uno", "due", "tre", "quattro"]
+
+for i in range(len(arv)):
+   print(arv[i], "-", eesti[i], "-", inglise[i], "-", itaalia[i])
 
 #14
 linnad = ["Tallinn", "Helsingi", "Stockholm", "Oslo", "Riia",
@@ -42,4 +52,17 @@ for linn in linnad:
     print(linn)
 linnad.sort()
 print("sorteerid linnad")
+for linn in linnad:
+    print(linn)
+linn1=input("Sisesta esimene pealinn")
+linn2=input("Sisesta teine pealinn")
+linnad.append(linn1)
+linnad.append(linn2)
 
+linnad.sort()
+
+print("Kõik pealinnad:")
+for i in range(len(linnad)):
+    print(i + 1, "-", linnad[i])
+
+print("\nMeie loendis on", len(linnad), "Euroopa pealinna.")
