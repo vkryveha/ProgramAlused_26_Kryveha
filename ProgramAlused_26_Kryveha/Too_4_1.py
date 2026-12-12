@@ -1,3 +1,77 @@
+# Tunnitoo
+
+
+#1. Ostunimekiri
+tooted.append('juust')
+print("Tooted pärast juustu lisamist:", tooted)
+tooted.insert(0, 'munad')
+tooted = ['piim', 'leib', 'või']
+print("Tooted enne miitmist:", tooted)
+print("Tooted pärast munade lisamist:", tooted)
+tooted.remove('või')
+print("Tooted pärast või eemaldamist:", tooted)
+tooted.sort()
+for i, toode in enumerate(tooted, 1):
+    print(f"{i}. {toode}")
+print("Tooted kokku:", len(tooted))
+
+
+
+from random import *
+hinnad=[]
+for toode in tooted:
+    hind=round(uniform (0.5,3), 2)
+    hinnad.append(hind)
+print("Tooted ja hinnad:")
+for i in range(len(tooted)):
+    print(f"{tooted[i]}: {hinnad[i]} €")
+arve=[]
+kokku=0
+for ost in tooted:
+    while True:
+        vastus = input(f"Kas soovid osta {ost}? (jah/ei): ").strip().lower()
+        if vastus in ['jah', 'ei']:
+            break
+        else:
+            print("Palun sisesta ['jah' või 'ei'.")
+    if vastus == 'jah':
+        while True:
+            kogus = input(f"Kui palju {ost} soovid osta? ")
+            if kogus.isdigit() and int(kogus) > 0:
+                kogus = int(kogus)
+                break
+            else:
+                print("Palun sisesta positiivne täisarv.")
+        summa = kogus * hinnad[tooted.index(ost)]
+        kokku += summa
+        print(f"Ostetud: {kogus} x {ost} = {summa:.2f} €")
+        arve.append((ost, kogus, hinnad[tooted.index(ost)], summa))
+if kokku==0:
+    print("Sa ei ostnud midagi.")
+else:
+    print(f"\nArve nr {randint(100, 9999)}:")
+    for ost, kogus, hind, summa in arve:
+        print(f"{ost}: {kogus} x {hind:.2f} € = {summa:.2f} €")
+print(f"Kokku: {kokku:.2f} €")
+
+
+
+#2. Hinded
+hinded=[]
+for i in range(randint(1, 5), randint(5, 50)):
+    hinne=randint(1,5)
+    hinded.append(hinne)
+    print("Hinded:", hinded)
+    print("Hindete arv:", len(hinded))
+    keskmine = round(sum(hinded)/len(hinded),2)
+    print("Keskmine hinne:", keskmine)
+    print("Parim hinne:", max(hinded))
+    print("Halvim hinne:", min(hinded))
+    print("Viited on:", hinded.count(5))
+
+
+#Töö 4.1
+
 #ülesanne 2.2. Kordustega nimed 
 nimed = ["Mari", "Anna", "Mari", "Jaan", "Anna"]
 uued = []
@@ -18,32 +92,55 @@ keskmine = sum(vanused) / len(vanused)
 print("Keskmine vanus:", round(keskmine, 2))
 
 # Ülesanne 8. Võrdse pikkusega sõned
-list1=['tamm', 'taevas', 'elevant']
-list2['a', 'aa', 'aaa', 'aaaa', 'aaaaa']
-list3['qweasdqweas', 'q', 'rteww', 'ewqqqq']
-max_pikkus = max (len(s) for s in list1)
+
+list1 = ['tamm', 'taevas', 'elevant']
+list2 = ['a', 'aa', 'aaa', 'aaaa', 'aaaaa']
+list3 = ['qweasdqweas', 'q', 'rteww', 'ewqqqq']
+
+max_pikkus = max(len(s) for s in list1)
+
 for i in range(len(list1)):
-    list[i]= list[i].ljust(max_pikkus1, '_')
+    list1[i] = list1[i].ljust(max_pikkus, '_')
+
 print("list1:", list1)
-unikaalsed=[]
-for s in list2:
-    if s not in unikaalsed:
-        unikaalsed.append(s)
 
-print("list2:", dublikaadid)
+max_pikkus = max(len(s) for s in list2)
+
+for i in range(len(list2)):
+    list2[i] = list2[i].ljust(max_pikkus, '_')
+
+print("list2:", list2)
+
+max_pikkus = max(len(s) for s in list3)
+
+for i in range(len(list3)):
+    list3[i] = list3[i].ljust(max_pikkus, '_')
+
+print("list3:", list3)
 
 
-# Ülesanne 15. Lihtne sõnaraamat
+# Ülesanne 14. Lihtne sõnaraamat
 
-arv = [1, 2, 3, 4]
-eesti = ["üks", "kaks", "kolm", "neli"]
-inglise = ["one", "two", "three", "four"]
-itaalia = ["uno", "due", "tre", "quattro"]
+arv = [1, 2, 3, 4, 5, 6]
+eesti = ["üks", "kaks", "kolm", "neli", "viis", "kuus"]
+inglise = ["one", "two", "three", "four", "five", "six"]
+itaalia = ["uno", "due", "tre", "quattro", "cinque", "sei"]
 
 for i in range(len(arv)):
-   print(arv[i], "-", eesti[i], "-", inglise[i], "-", itaalia[i])
+    print(arv[i], "-", eesti[i], "-", inglise[i], "-", itaalia[i])
 
-#14
+if "tre" in itaalia:
+    print("tre on olemas")
+else:
+    print("tre ei ole olemas")
+
+print(sorted(arv))
+print(sorted(eesti))
+print(sorted(inglise))
+print(sorted(itaalia))
+
+
+#13
 linnad = ["Tallinn", "Helsingi", "Stockholm", "Oslo", "Riia",
           "Vilnius", "Berliin", "Pariis", "Rooma", "Madrid"]
 
