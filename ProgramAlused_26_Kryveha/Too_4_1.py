@@ -9,7 +9,7 @@ print("5 - Võrdse pikkusega sõned (15)")
 print("6 - Lihtne sõnaraamat (14)")
 print("7 - Euroopa pealinnad (13)")
 
-valik = input("Sisesta valik (1-7) => ")
+valik = input("Sisesta valik (1-7): ")
 
 if valik == "1":
     #1. Ostunimekiri
